@@ -1,6 +1,6 @@
 # User creation API:
 
-/users
+### /users
 
   Method: POST
 
@@ -28,7 +28,7 @@
 
 # Login API:
 
-/login
+### /login
 
   Method: GET
 
@@ -47,7 +47,7 @@
 
 Note: All /api endpoints need to first validate the api_key and api_user in the auth_token table. If the token is not found or doesn't match return 401.
 
-/api/logout
+### /api/logout
 
   Method: POST
 
@@ -62,7 +62,7 @@ Note: All /api endpoints need to first validate the api_key and api_user in the 
     - Return code 204
 
 
-/api/records
+### /api/records
 
   Method: GET
 
@@ -85,7 +85,7 @@ Note: All /api endpoints need to first validate the api_key and api_user in the 
     - Return a JSON object for the new record with id: {"id":"", "age":"<?>",...}
     - Return code 200
 
-/api/records/{record_id}
+### /api/records/{record_id}
 
   Method: GET
 
