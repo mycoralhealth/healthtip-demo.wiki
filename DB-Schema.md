@@ -7,9 +7,11 @@ password text NOT NULL
 );
 
 CREATE TABLE auth_tokens (
-api_user text NOT NULL,
-api_key text NOT NULL
+api_user INTEGER NOT NULL,
+api_key text NOT NULL,
+FOREIGN KEY(api_user) REFERENCES users(ROWID)
 );
+
 
 CREATE TABLE records (
 user_id INTEGER NOT NULL,
