@@ -30,7 +30,7 @@
 
 ### /login
 
-  Method: GET
+  Method: POST
 
   Content (application-json): Ignore
 
