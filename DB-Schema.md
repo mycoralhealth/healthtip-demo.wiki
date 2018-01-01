@@ -1,5 +1,4 @@
 CREATE TABLE users (
-ROWID INTEGER NOT NULL,
 email text NOT NULL,
 first_name text NOT NULL,
 last_name text NOT NULL,
