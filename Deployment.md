@@ -4,6 +4,7 @@ Until we move over to our other production servers, here are the general deploym
 
 - Linode VPS
 - Ubuntu 16.04
+- DNS vps1.mycoralhealth.com
 
 ### Deployment
 
