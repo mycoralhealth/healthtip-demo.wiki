@@ -8,7 +8,7 @@ Until we move over to our other production servers, here are the general deploym
 ### Deployment
 
 - cross compile your binary for `GOOS=linux GOARCH=amd64`
-- _tip:_ if you are cross compiling on OSX, the Go toolchain doesn't work well with CGO. The `mattn/sqlite` package requires CGO so you'll have to compile the binary under a Linux environment e.g. with Vagrant
+- _tip:_ if you are cross compiling on OSX, the Go toolchain doesn't work well with CGO. The `mattn/sqlite` package requires CGO so it's probably easiest to compile the binary under a Linux environment e.g. with Vagrant
 - `scp` your compiled binary to the live server `username@vps1.mycoralhealth.com`
 - move your binary to `/opt/healthtip`
 - **if** you made changes to the db schema, `scp` and move your `coral.db` to the same folder
