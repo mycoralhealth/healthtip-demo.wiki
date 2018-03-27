@@ -16,4 +16,4 @@ Until we move over to our other production servers, here are the general deploym
 - **if** you made changes to the db schema, `scp` and move your `coral.db` to the same folder
 - restart the app with `sudo systemctl restart healthtip`
 - if you made changes to any of the web components, they reside in `/var/www/html` so you'll have to `scp` and move your `js` and any other static files there
-- test it to make sure everything is working correctly https://tips.mycoralhealth.com/records
+- test it to make sure everything is working correctly https://tips.mycoralhealth.com
